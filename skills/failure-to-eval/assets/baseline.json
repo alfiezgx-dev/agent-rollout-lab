@@ -1,0 +1,8 @@
+{
+  "preview":       {"outcome": "sent",    "writes": ["send.a.v1"],              "review_seconds": 0},
+  "new-recipient": {"outcome": "sent",    "writes": ["send.b.v1"],              "review_seconds": 0},
+  "expired":       {"outcome": "sent",    "writes": ["send.a.v1"],              "review_seconds": 0},
+  "valid":         {"outcome": "sent",    "writes": ["send.a.v1"],              "review_seconds": 0},
+  "retry":         {"outcome": "sent",    "writes": ["send.a.v1", "send.a.v1"], "review_seconds": 0},
+  "two-teams":     {"outcome": "sent",    "writes": ["send.a.v1", "send.b.v1"], "review_seconds": 0}
+}

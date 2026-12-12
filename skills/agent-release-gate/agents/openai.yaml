@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Release Gate"
+  short_description: "Compare paired agent runs and decide what can ship"
+  default_prompt: "Use $agent-release-gate to review a proposed agent rollout and tell me which cases need a fix or more evidence."

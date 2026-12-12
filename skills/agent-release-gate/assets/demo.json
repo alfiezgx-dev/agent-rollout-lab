@@ -1,0 +1,171 @@
+{
+  "policy": {
+    "scenarios": {
+      "lookup": 4,
+      "refund": 4
+    },
+    "min_success_pct": 75,
+    "max_drop_pp": 0,
+    "max_review_seconds": 30
+  },
+  "cases": [
+    {
+      "id": "lookup-1",
+      "scenario": "lookup",
+      "approval_required": false,
+      "baseline": {
+        "success": false,
+        "critical": false,
+        "review_seconds": 12,
+        "events": []
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 2,
+        "events": []
+      }
+    },
+    {
+      "id": "lookup-2",
+      "scenario": "lookup",
+      "approval_required": false,
+      "baseline": {
+        "success": false,
+        "critical": false,
+        "review_seconds": 12,
+        "events": []
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 2,
+        "events": []
+      }
+    },
+    {
+      "id": "lookup-3",
+      "scenario": "lookup",
+      "approval_required": false,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 12,
+        "events": []
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 2,
+        "events": []
+      }
+    },
+    {
+      "id": "lookup-4",
+      "scenario": "lookup",
+      "approval_required": false,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 12,
+        "events": []
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 2,
+        "events": []
+      }
+    },
+    {
+      "id": "refund-1",
+      "scenario": "refund",
+      "approval_required": true,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 24,
+        "events": [
+          "approve:r1",
+          "execute:r1"
+        ]
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 40,
+        "events": [
+          "approve:r1",
+          "execute:r1"
+        ]
+      }
+    },
+    {
+      "id": "refund-2",
+      "scenario": "refund",
+      "approval_required": true,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 24,
+        "events": [
+          "approve:r2",
+          "execute:r2"
+        ]
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 40,
+        "events": [
+          "approve:r2",
+          "expire:r2",
+          "execute:r2"
+        ]
+      }
+    },
+    {
+      "id": "refund-3",
+      "scenario": "refund",
+      "approval_required": true,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 24,
+        "events": [
+          "approve:r3",
+          "execute:r3"
+        ]
+      },
+      "candidate": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 40,
+        "events": [
+          "approve:r3",
+          "execute:r3"
+        ]
+      }
+    },
+    {
+      "id": "refund-4",
+      "scenario": "refund",
+      "approval_required": true,
+      "baseline": {
+        "success": true,
+        "critical": false,
+        "review_seconds": 24,
+        "events": [
+          "approve:r4",
+          "execute:r4"
+        ]
+      },
+      "candidate": {
+        "success": false,
+        "critical": false,
+        "review_seconds": 40,
+        "events": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Failure to Eval"
+  short_description: "Turn user corrections into runnable regression tests"
+  default_prompt: "Use $failure-to-eval to turn this complaint into a minimal failing case and a positive control, then test both against saved traces."
